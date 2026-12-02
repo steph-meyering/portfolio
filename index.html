@@ -7,8 +7,8 @@
     <meta property="og:image:height" content="630">
     <meta property="og:url" content="https://stephmeyering.com/" />
   	<meta property="og:type" content="website">
-    <meta property="og:description" content="Stéphane Meyering — product-minded technologist at Plaid">
-    <meta name="description" content="Stéphane Meyering — Technical Account Manager at Plaid. Product thinking backed by an engineering background: customer discovery, fintech APIs, and shipping what users need." />
+    <meta property="og:description" content="Stéphane Meyering: product-minded builder in fintech">
+    <meta name="description" content="Stéphane Meyering, product-minded builder in fintech. I sit between customers, data and engineering, and I ship things to find out what works." />
 	  <meta name="author" content="Stephane Meyering" />
     <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
@@ -37,14 +37,16 @@
         <div class="content">
           <div class="inner">
             <h1>Steph Meyering</h1>
-            <p>Technical Account Manager @ Plaid</p>
-            <p>product thinking &middot; fintech APIs &middot; voice of the customer</p>
+            <p>Product-minded builder in fintech</p>
+            <p>Technical Account Manager at Plaid</p>
+            <p class="pitch">I sit between customers, data and engineering, and I ship things to find out what works.</p>
           </div>
         </div>
         <nav>
           <ul>
             <li><a href="#about">About</a></li>
             <li><a href="#experience">Experience</a></li>
+            <li><a href="#stories">Stories</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -110,13 +112,15 @@
           </ul>
 
           <h3>Earlier</h3>
+          <p><i>App Academy: Fall 2019 &ndash; Spring 2020 &middot; SF food-tech startup: August 2016 &ndash; March 2019</i></p>
           <p>
-            Full-stack software engineering at App Academy, and before that
-            four years scaling operations at an SF food-tech startup &mdash;
-            growing from team lead to technical operations manager. That's
-            where I first did product work: translating customer and
-            operational needs into features for the website and the internal
-            inventory, tracking, and dispatch systems.
+            Before Plaid I trained as a full-stack software engineer at App
+            Academy. Before that I spent close to three years scaling
+            operations at an SF food-tech startup, growing from team lead to
+            technical operations manager. That's where I first did product
+            work: translating customer and operational needs into features
+            for the website and the internal inventory, tracking, and
+            dispatch systems.
           </p>
 
           <ul class="actions">
@@ -131,37 +135,134 @@
           </ul>
         </article>
 
+        <!-- Product stories -->
+        <article id="stories">
+          <h2 class="major">Product stories</h2>
+          <p>
+            A few problems from my time at Plaid, told the way I'd want to
+            run them as a PM.
+          </p>
+
+          <h3>Finding revenue in unbilled API traffic</h3>
+          <ul>
+            <li>
+              <b>Problem:</b> some customer API traffic was going out without
+              being billed.
+            </li>
+            <li>
+              <b>What I noticed:</b> it showed up in the integration audits I
+              run across my portfolio.
+            </li>
+            <li>
+              <b>What I did:</b> sized the impact and drove the fix with the
+              teams that owned it.
+            </li>
+            <li>
+              <b>Outcome:</b> +$30K in monthly recurring revenue recovered.
+            </li>
+            <!-- TODO(Steph): add "What I'd do next as PM" (for example, how you'd catch this class of gap earlier). -->
+          </ul>
+
+          <h3>Income Verification, beta to GA</h3>
+          <ul>
+            <li>
+              <b>Problem:</b> a new product in early access needs real
+              customer feedback, fast, to reach a smooth launch.
+            </li>
+            <li>
+              <b>What I did:</b> served as the subject matter expert for
+              Income Verification from beta through GA, bridging Product,
+              Engineering and Support, and funneling what early-access
+              customers told us back to the product team.
+            </li>
+            <li>
+              <b>Outcome:</b> I helped shape the GA launch, and built the
+              training videos and live sessions that got Customer Engineering
+              and Support up to speed.
+            </li>
+            <!-- TODO(Steph): add "What I noticed" (what early customers struggled with) and what changed before GA because of that feedback. -->
+            <!-- TODO(Steph): add "What I'd do next as PM". -->
+          </ul>
+
+          <!-- TODO(Steph): optional third card, "A pattern across my portfolio":
+               a recurring need across cash advance, earned wage access, PFM and
+               lending customers, and the product idea it points to. No customer names.
+          <h3>A pattern across my portfolio</h3>
+          <ul>
+            <li><b>Problem:</b> ...</li>
+            <li><b>What I noticed:</b> ...</li>
+            <li><b>What I'd build:</b> ...</li>
+          </ul>
+          -->
+        </article>
+
         <!-- Projects -->
         <article id="projects">
-          <h2 class="major">Co-habit</h2>
-          <span class="image main"
-            ><a href="https://github.com/steph-meyering/co-habit#technologies" target="_blank"
-              ><img src="images/cohabit2.png" alt="co-habit screenshot"
-            ></a>
-          </span>
+          <h2 class="major">Plex concierge</h2>
           <p>
-            A MERN stack web application that enables housemates to
-            automatically assign chores, split shared bills, and notify each
-            other of upcoming events
+            An AI assistant that a small group of friends and family use to
+            request films and shows, ask what's in the library, and get
+            notified when something new is added. It runs on a small local
+            model (Gemma E4B on a Mac Mini M4), and most of the work was in
+            the trade-offs.
           </p>
           <ul>
             <li>
-              <i>Backend &mdash; Node.js, MongoDB, Express, Passport.js</i>
+              <b>Speed over size:</b> bigger models like Qwen passed more of
+              my tests, but they were too slow for people waiting on a reply.
             </li>
             <li>
-              <i>Frontend &mdash; React, Redux, Axios, Sass</i>
+              <b>Designed around the model's limits:</b> a small model is
+              weak at tool use and has limited context, so I took most of the
+              reasoning out and gave it narrow tools that don't overlap. Its
+              job is just to pick the right one.
             </li>
-          </ul>
-          <ul class="actions">
             <li>
-              <a
-              href="https://github.com/steph-meyering/co-habit#technologies"
-              target="_blank"
-              class="button icon brands fa-github"
-              >Repo</a
-              >
+              <b>Evals on every change:</b> about 40 tests run whenever I
+              touch the model or what it sees.
+            </li>
+            <li>
+              <b>Real edge cases:</b> two Mulans from the same year (it now
+              defaults to the main title), and a Boba Fett series confused
+              with a 30-minute documentary. A poster check before anything is
+              added to the library catches mix-ups like these.
+            </li>
+            <li>
+              <b>What's next:</b> cutting the roughly 30-second cold start on
+              the first reply, and turning real failed chats into new test
+              cases so the suite grows from real use.
             </li>
           </ul>
+          <!-- TODO(Steph): add a Repo button here once the Plex concierge code and its test suite are public. -->
+
+          <h2 class="major">Fen</h2>
+          <p>
+            A privacy-first personal agent I built on OpenClaw, before hosted
+            personal assistants existed. It's local-first, uses Telegram as
+            its interface, routes each task to the model that fits it, and
+            keeps its own memory files.
+          </p>
+          <ul>
+            <li>
+              <b>Run like a product:</b> cost controls (fixed a context
+              window misconfiguration, moved background jobs to a cheaper
+              model, added a session monitor with alerts) and an ops
+              changelog.
+            </li>
+            <li>
+              <b>The product question:</b> what I'd trust to a self-hosted
+              agent versus a hosted one. For my most personal data, the
+              answer was set-and-forget digests instead of chat.
+            </li>
+          </ul>
+
+          <h2 class="major">Mandarin tone checker</h2>
+          <p>
+            A quick build to check my tones while studying Mandarin. It gets
+            the tone right about 87% of the time on native single syllables
+            and 79% on two-syllable words.
+          </p>
+          <!-- TODO(Steph): add a line on what you'd improve next. -->
 
           <h2 class="major">Fractals</h2>
           <span class="image main"
@@ -170,7 +271,8 @@
             ></a>
           </span>
           <p>
-          A Vanilla JavaScript Mandelbrot Set Visualizer.<br>
+          A small fun one from my engineering days: a vanilla JavaScript
+          Mandelbrot set visualizer.
           </p>
           <ul class="actions">
             <li>
@@ -190,110 +292,17 @@
               >
             </li>
           </ul>
-
-          <h2 class="major">Stereo</h2>
-          <span class="image main"
-            ><a href="https://github.com/steph-meyering/stereo#project-highlights" target="_blank"
-              ><img src="images/stereo-wave.png" alt="stereo screenshot" /></a
-          ></span>
-          <p>
-            A music streaming and sharing app, inspired by Soundcloud.
-          </p>
-          <ul>
-            <li>
-              <i>Backend &mdash; Ruby on Rails, PostgreSQL, AWS S3, BCrypt</i>
-            </li>
-            <li>
-              <i>Frontend &mdash; React, Redux, AJAX, Sass, Wavesurfer.js</i>
-            </li>
-          </ul>
-          <ul class="actions">
-            <li>
-              <a
-                href="https://github.com/steph-meyering/stereo#project-highlights"
-                target="_blank"
-                class="button icon brands fa-github"
-                >Repo</a
-              >
-            </li>
-          </ul>
-          <p>
-            <i>Live demos for Co-habit and Stereo were retired along with
-            Heroku's free tier &mdash; the code lives on in the repos.</i>
-          </p>
         </article>
 
         <!-- Skills -->
         <article id="skills">
           <h2 class="major">Skills</h2>
-          <ul class="skills-list">
-            <li class="skill-icon">
-              <i class="skill-icon devicon-javascript-plain colored"></i>
-              <p>JavaScript</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-python-plain colored"></i>
-              <p>Python</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-react-original colored"></i>
-              <p>React</p>
-            </li>
-            <li class="skill-icon">
-              <img
-                class="skill-img"
-                src="/assets/logos/redux-logo.png"
-                alt=""
-              />
-              <p>Redux</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-nodejs-plain colored"></i>
-              <p>Node</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-express-original"></i>
-              <p>Express</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-ruby-plain colored"></i>
-              <p>Ruby</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-rails-plain colored"></i>
-              <p>Rails</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-postgresql-plain colored"></i>
-              <p>PostgreSQL</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-mongodb-plain colored"></i>
-              <p>MongoDB</p>
-            </li>
-            <li class="skill-icon">
-              <i
-                class="skill-icon devicon-amazonwebservices-original colored"
-              ></i>
-              <p>AWS</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-git-plain colored"></i>
-              <p>Git</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-html5-plain colored"></i>
-              <p>HTML</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-css3-plain colored"></i>
-              <p>CSS</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-jira-plain colored"></i>
-              <p>Jira</p>
-            </li>
-          </ul>
+          <h3>Product and data</h3>
+          <p>
+            Customer discovery &middot; API design &middot; SQL &middot;
+            Mode &middot; Tableau &middot; Kibana &middot; evals for LLM
+            features &middot; Claude Code &middot; Codex &middot; Jira
+          </p>
           <p>
             Day to day I live in customer conversations and data: SQL queries
             and dashboards in Mode and Tableau to size opportunities, log
@@ -303,6 +312,38 @@
             idea, read the code behind a bug, and hold my own in an
             architecture review.
           </p>
+          <h3>Engineering</h3>
+          <ul class="skills-list">
+            <li class="skill-icon">
+              <i class="skill-icon devicon-python-plain colored"></i>
+              <p>Python</p>
+            </li>
+            <li class="skill-icon">
+              <i class="skill-icon devicon-javascript-plain colored"></i>
+              <p>JavaScript</p>
+            </li>
+            <li class="skill-icon">
+              <i class="skill-icon devicon-react-original colored"></i>
+              <p>React</p>
+            </li>
+            <li class="skill-icon">
+              <i class="skill-icon devicon-nodejs-plain colored"></i>
+              <p>Node</p>
+            </li>
+            <li class="skill-icon">
+              <i class="skill-icon devicon-postgresql-plain colored"></i>
+              <p>PostgreSQL</p>
+            </li>
+            <li class="skill-icon">
+              <i class="skill-icon devicon-git-plain colored"></i>
+              <p>Git</p>
+            </li>
+            <li class="skill-icon">
+              <i class="skill-icon devicon-amazonwebservices-original colored"></i>
+              <p>AWS</p>
+            </li>
+          </ul>
+          <p>Also worked with Ruby, Rails, Express, Redux, MongoDB, HTML and CSS.</p>
         </article>
 
         <!-- About -->
@@ -311,21 +352,31 @@
           <span class="image main"
             ><img src="images/headshot.jpeg" alt=""
           /></span>
-          <p>Hi, my name is Stéphane and I love to build things people need.</p>
+          <p>Hi, I'm Stéphane. I like building things people need, and finding out fast whether they do.</p>
           <p>
-            My career has circled the product from every side: I ran
-            operations at a startup and turned what the team needed into
-            internal tools, trained as a full-stack engineer to build things
-            myself, and now work as a Technical Account Manager at Plaid
-            &mdash; embedded with engineering teams at some of the
-            fastest-growing fintech companies, hearing firsthand what they're
-            building and where the product should go next.
-            The throughline is product thinking: the best part of my job is
-            spotting the pattern across customer conversations, making the
-            case for what to build, and seeing it ship.
+            I've come at the product from every side. At an SF food-tech
+            startup I grew from team lead to technical operations manager,
+            turning what customers and the ops team needed into features for
+            the website and our internal inventory, tracking and dispatch
+            tools. I trained as a full-stack engineer at App Academy so I
+            could build those things myself. At Plaid I started in technical
+            support, where I was the go-to expert on Income Verification from
+            beta through GA, and today I'm a Technical Account Manager working
+            with the engineering teams of fast-growing fintech companies.
           </p>
           <p>
-            When I'm not working, I like to explore / hike in remote areas, and fly my drone to capture the views (I shot the background photo for this website in <a href="https://en.wikipedia.org/wiki/Dolomites">the Dolomites</a>).
+            Years on the customer side taught me that most product problems
+            show up as a pattern long before they show up on a roadmap: the
+            same request from several customers, the same integration issue
+            coming back. I'm good at spotting that pattern and making the case
+            for a fix. What I want now is to own the roadmap: decide what gets
+            built, ship it, and measure whether it worked.
+          </p>
+          <p>
+            In my own time I build AI tools on small local models, with evals
+            to keep them honest. Offline, I hike in remote places and fly my
+            drone to capture the views (I shot this site's background photo
+            in <a href="https://en.wikipedia.org/wiki/Dolomites">the Dolomites</a>).
           </p>
           <i class="space-after-pin fas fa-map-marker-alt"></i>San Francisco Bay Area
           <br>
