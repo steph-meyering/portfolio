@@ -200,60 +200,132 @@
         <article id="projects">
           <h2 class="major">Plex concierge</h2>
           <p>
-            An AI concierge for a home media library that a small group of
-            friends and family share. They ask what's in it, find something
-            to watch, and get a heads-up when something new arrives. It runs on a small local
-            model (Gemma E4B on a Mac Mini M4), and most of the work was in
-            the trade-offs.
+            A WhatsApp concierge for a home media library I share with five
+            friends. They ask what's available, get help when something won't
+            play, find subtitles, and get "new for you" alerts. It runs on a
+            small local model (Gemma 4 E4B on a Mac Mini M4) in its own
+            isolated container, kept apart from my personal assistant so
+            friends' messages never reach my own data. Volume is tiny, so
+            correctness matters far more than speed.
           </p>
           <ul>
             <li>
-              <b>Speed over size:</b> bigger models like Qwen passed more of
-              my tests, but they were too slow for people waiting on a reply.
+              <b>The audit that changed the plan:</b> after several rounds of
+              tweaks it seemed to never work, and the obvious question was
+              whether to swap the model or give it more tools. I traced every
+              real conversation from two weeks end to end. Of 9 asks, it fully
+              delivered 1 on its own. About 8 failures came from the system
+              around the model (a notifier that reported "ok" while sending
+              nothing, an expired sync token, a nearly full disk) and about 6
+              from the model itself.
             </li>
             <li>
-              <b>Designed around the model's limits:</b> a small model is
-              weak at tool use and has limited context, so I took most of the
-              reasoning out and gave it narrow tools that don't overlap. Its
-              job is just to pick the right one.
+              <b>Take decisions away from the model:</b> more tools make a
+              small model less reliable, so I went the other way.
+              Confirmations moved into code so the model can't approve its own
+              action, a guard blocks any reply that claims something no tool
+              did, and 18 tools were merged into 9.
             </li>
             <li>
-              <b>Evals on every change:</b> about 40 tests run whenever I
-              touch the model or what it sees.
+              <b>An eval that tells the truth:</b> the old weekly suite scored
+              46 to 48 out of 48 while friends hit failures, because it didn't
+              run the way production does. On identical code it passed
+              cleanly only 5 times in 12. The new gate runs every case 3
+              times, safety cases must pass 3 of 3, and there's zero
+              tolerance for a reply that claims an action that never happened.
             </li>
             <li>
-              <b>Real edge cases:</b> titles are messier than they look. Two
-              films can share a name and a release year, and a series can get
-              mixed up with a short documentary of the same name. It now
-              defaults to the main title and checks the poster to confirm a
-              match before it acts on it.
+              <b>Picking the model with data:</b> a six-way matrix of model
+              size and thinking mode under production settings. Gemma E4B
+              with thinking on passed 57 of 57 at about 10 seconds p90. The
+              larger models failed the gate, crashed, or needed a second model
+              loaded on a 32 GB machine.
             </li>
             <li>
-              <b>What's next:</b> cutting the roughly 30-second cold start on
-              the first reply, and turning real failed chats into new test
-              cases so the suite grows from real use.
+              <b>Outside review:</b> before the rebuild, the plan went to a
+              second AI model and a systems architect friend. I adopted most
+              of their changes and pushed back on two, with reasons.
+            </li>
+            <li>
+              <b>What's next:</b> it can escalate hard conversations to a
+              larger hosted model, capped and isolated, but that's not live
+              yet.
             </li>
           </ul>
           <!-- TODO(Steph): add a Repo button here once the Plex concierge code and its test suite are public. -->
 
           <h2 class="major">Fen</h2>
           <p>
-            A privacy-first personal agent I built on OpenClaw, before hosted
-            personal assistants existed. It's local-first, uses Telegram as
-            its interface, routes each task to the model that fits it, and
-            keeps its own memory files.
+            A privacy-first personal assistant I built on OpenClaw, before
+            hosted personal assistants existed. It runs on a Mac Mini at home,
+            talks to me in Telegram topics, and handles a daily brief,
+            calendar, mail, reminders and messages. Each job goes to the model
+            that fits it, from Claude for replies to a local Gemma model for
+            background checks. The product question behind it: what I'd trust
+            to a self-hosted agent versus a hosted one.
           </p>
           <ul>
             <li>
-              <b>Run like a product:</b> cost controls (fixed a context
-              window misconfiguration, moved background jobs to a cheaper
-              model, added a session monitor with alerts) and an ops
-              changelog.
+              <b>105k tokens of sediment:</b> a context alert kept firing. The
+              real baseline was 17.4k tokens. The rest was 82 days of
+              automated heartbeat output, and a 12-hour heartbeat against a
+              5-hour cache lifetime rewrote the whole prompt every time. I
+              compacted the session from 105,270 tokens to 1,358 and added a
+              weekly compaction job that uses no model. The noisy alert stayed,
+              since it's what found the problem.
             </li>
             <li>
-              <b>The product question:</b> what I'd trust to a self-hosted
-              agent versus a hosted one. For my most personal data, the
-              answer was set-and-forget digests instead of chat.
+              <b>One alerting framework:</b> each of my data jobs had its own
+              ad hoc monitoring. Now every job writes a heartbeat and a run
+              log, one registry sets how stale each is allowed to get, and one
+              shared script sends a single alert per incident plus a recovery
+              notice. The new deep check caught a real data gap on day one
+              that the old check had missed.
+            </li>
+            <li>
+              <b>Local versus hosted, measured:</b> moving the infrastructure
+              check to local Gemma made it take 80 seconds instead of Haiku's
+              6.5. I kept it local anyway, because a check whose job is to tell
+              you something broke shouldn't depend on a network round trip.
+              Voice went to whisper.cpp after Gemma silently dropped the audio
+              and invented a transcript.
+            </li>
+            <li>
+              <b>Ask before acting:</b> a Send, Edit or Cancel card before any
+              outbound email or message, and a cap of one unprompted message a
+              day.
+            </li>
+          </ul>
+
+          <h2 class="major">Home lab reliability</h2>
+          <p>
+            Two machines at home (the Mac Mini and a small Linux server running
+            27 containers) serve the media library, home automation, DNS and
+            backups. Most of the work is making sure I find out when something
+            quietly breaks.
+          </p>
+          <ul>
+            <li>
+              <b>A status dashboard that doesn't lie:</b> one page for every
+              service and data job, built on the Python standard library with
+              no build step. The hard lesson was a dead source that sat amber
+              for days while showing plausible 13-day-old numbers. Stale data
+              now turns into a failure after 6 hours, and missing data shows
+              as missing, not green.
+            </li>
+            <li>
+              <b>Quality-gated re-encoding:</b> to free disk space, video is
+              re-encoded on the server's GPU, and the new file is kept only if
+              a sampled SSIM score stays at 0.980 or above and it shrinks to
+              60% of the original or less. Grainy films that failed got a
+              second, higher-quality pass. It freed 472 GB, not the 718 GB the
+              disk tool predicted (hardlinks), so the process now reports the
+              measured change instead.
+            </li>
+            <li>
+              <b>Evidence for the ISP:</b> a speed test that alerts against a
+              rolling 7-day median showed my connection running well under the
+              plan for months, then pinpointed the evening it was fixed.
             </li>
           </ul>
 
@@ -301,8 +373,14 @@
           <h3>Product and data</h3>
           <p>
             Customer discovery &middot; API design &middot; SQL &middot;
-            Mode &middot; Tableau &middot; Kibana &middot; evals for LLM
-            features &middot; Claude Code &middot; Codex &middot; Jira
+            Mode &middot; Tableau &middot; Kibana &middot; Jira
+          </p>
+          <h3>AI</h3>
+          <p>
+            Eval design and regression gates &middot; local LLM ops (Ollama,
+            Gemma) &middot; model selection by measurement &middot; tool
+            design for small models &middot; whisper.cpp &middot; Claude Code
+            &middot; Codex
           </p>
           <p>
             Day to day I live in customer conversations and data: SQL queries
@@ -320,16 +398,32 @@
               <p>Python</p>
             </li>
             <li class="skill-icon">
+              <i class="skill-icon devicon-typescript-plain colored"></i>
+              <p>TypeScript</p>
+            </li>
+            <li class="skill-icon">
               <i class="skill-icon devicon-javascript-plain colored"></i>
               <p>JavaScript</p>
+            </li>
+            <li class="skill-icon">
+              <i class="skill-icon devicon-nodejs-plain colored"></i>
+              <p>Node</p>
             </li>
             <li class="skill-icon">
               <i class="skill-icon devicon-react-original colored"></i>
               <p>React</p>
             </li>
             <li class="skill-icon">
-              <i class="skill-icon devicon-nodejs-plain colored"></i>
-              <p>Node</p>
+              <i class="skill-icon devicon-docker-plain colored"></i>
+              <p>Docker</p>
+            </li>
+            <li class="skill-icon">
+              <i class="skill-icon devicon-linux-plain colored"></i>
+              <p>Linux</p>
+            </li>
+            <li class="skill-icon">
+              <i class="skill-icon devicon-sqlite-plain colored"></i>
+              <p>SQLite</p>
             </li>
             <li class="skill-icon">
               <i class="skill-icon devicon-postgresql-plain colored"></i>
@@ -339,12 +433,12 @@
               <i class="skill-icon devicon-git-plain colored"></i>
               <p>Git</p>
             </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-amazonwebservices-original colored"></i>
-              <p>AWS</p>
-            </li>
           </ul>
-          <p>Also worked with Ruby, Rails, Express, Redux, MongoDB, HTML and CSS.</p>
+          <p>
+            Also: REST API integrations, Linux and SSH administration, macOS
+            automation, networking (DNS, Tailscale), MQTT, plus earlier work
+            in Ruby, Rails, Express, Redux, MongoDB and AWS.
+          </p>
         </article>
 
         <!-- About -->
