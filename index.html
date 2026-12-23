@@ -1,413 +1,493 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta property="og:title" content="stephmeyering.com">
-	  <meta name="image" property="og:image" content="https://stephmeyering.com/images/og-image.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:url" content="https://stephmeyering.com/" />
-  	<meta property="og:type" content="website">
-    <meta property="og:description" content="Stéphane Meyering — product-minded technologist at Plaid">
-    <meta name="description" content="Stéphane Meyering — Technical Account Manager at Plaid. Product thinking backed by an engineering background: customer discovery, fintech APIs, and shipping what users need." />
-	  <meta name="author" content="Stephane Meyering" />
-    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
-    <link rel="manifest" href="favicon/site.webmanifest">
-    <title>Steph Meyering</title>
     <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1"
-    />
-    <link rel="stylesheet" href="assets/css/main.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Steph Meyering</title>
+    <meta name="description" content="Technical Account Manager at Plaid. Product stories from the customer side, and small-model AI tools with real evals." />
+    <meta name="author" content="Stephane Meyering" />
+    <meta name="theme-color" content="#0d1522" />
+    <meta property="og:title" content="Steph Meyering: product, fintech and applied AI" />
+    <meta property="og:description" content="Technical Account Manager at Plaid. Product stories from the customer side, and small-model AI tools with real evals." />
+    <meta property="og:image" content="https://stephmeyering.com/images/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://stephmeyering.com/" />
+    <meta property="og:type" content="website" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png" />
+    <link rel="manifest" href="favicon/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap"
     />
-    <noscript
-      ><link rel="stylesheet" href="assets/css/noscript.css"
-    /></noscript>
+    <link rel="stylesheet" href="assets/css/site.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
-  <body class="is-preload">
-    <!-- Wrapper -->
-    <div id="wrapper">
-      <!-- Header -->
-      <header id="header">
-        <div class="content">
-          <div class="inner">
-            <h1>Steph Meyering</h1>
-            <p>Technical Account Manager @ Plaid</p>
-            <p>product thinking &middot; fintech APIs &middot; voice of the customer</p>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <div class="wrap topbar__inner">
+        <a class="brand" href="#top" aria-label="Steph Meyering, home">
+          <span class="brand__mark" aria-hidden="true">S</span>
+          <span class="brand__name">Steph Meyering</span>
+        </a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#stories">Stories</a>
+          <a href="#projects">Projects</a>
+          <a href="#work">Work</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" id="top" aria-label="Steph Meyering">
+        <div class="hero__photo" aria-hidden="true"></div>
+        <div class="wrap hero__inner">
+          <div class="hero__meta">
+            <span>Product / Fintech / Applied AI</span>
+            <span class="hero__live"><span class="dot" aria-hidden="true"></span>San Francisco</span>
+          </div>
+
+          <h1 class="hero__name">
+            <span>Steph</span>
+            <span>Meyering<span class="accent">.</span></span>
+          </h1>
+
+          <div class="hero__foot">
+            <ol class="hero__list mono">
+              <li>01 / Customer problems, sized</li>
+              <li>02 / Fintech APIs</li>
+              <li>03 / Small models, real evals</li>
+            </ol>
+            <div class="hero__pitch">
+              <p class="hero__headline">
+                Product-minded builder in <em>fintech.</em>
+              </p>
+              <p class="hero__sub">
+                I sit between customers, data and engineering, and I ship
+                things to find out what works.
+              </p>
+              <p class="hero__role mono">Technical Account Manager at Plaid</p>
+              <p class="hero__proof">
+                Recently: found $30K a month in unbilled API traffic, and
+                rebuilt an AI concierge to pass a 57/57 eval gate.
+              </p>
+            </div>
+          </div>
+          <p class="hero__credit mono">Photo: my drone, the Dolomites</p>
+        </div>
+      </section>
+
+      <!-- Product stories -->
+      <section class="section section--tint" id="stories" aria-labelledby="stories-title">
+        <div class="wrap">
+          <div class="section__head">
+            <p class="label">001 / Product stories</p>
+            <p class="label">Plaid</p>
+          </div>
+          <h2 class="display" id="stories-title">Problems I <em>ran like a PM.</em></h2>
+          <p class="intro-line">Two problems from my time at Plaid, from what I noticed to what came of it.</p>
+
+          <div class="cards">
+            <article class="card reveal">
+              <p class="label">Story 01</p>
+              <h3>Finding revenue in unbilled API traffic</h3>
+              <dl class="steps">
+                <dt>Problem</dt><dd>Some customer API traffic was going out without being billed.</dd>
+                <dt>What I noticed</dt><dd>I spotted it in the integration audits I run across my portfolio.</dd>
+                <!-- TODO(Steph): name the signal you saw and how many accounts it touched. -->
+                <dt>What I did</dt><dd>Sized the impact and drove the fix with the teams that owned it.</dd>
+                <dt>Outcome</dt><dd>+$30K in monthly recurring revenue recovered.</dd>
+                <!-- TODO(Steph): add "What I'd do next as PM" (for example, how you'd catch this class of gap earlier). -->
+              </dl>
+            </article>
+
+            <article class="card reveal">
+              <p class="label">Story 02</p>
+              <h3>Income Verification, beta to GA</h3>
+              <dl class="steps">
+                <dt>Problem</dt><dd>Income Verification was in early access, and the product team needed real customer feedback before GA.</dd>
+                <!-- TODO(Steph): add "What I noticed" (what early customers struggled with) and what changed before GA because of that feedback. -->
+                <dt>What I did</dt><dd>Bridged Product, Engineering and Support, and brought what early-access customers told us back to the product team.</dd>
+                <dt>Outcome</dt><dd>Helped shape the GA launch, and built the training videos and live sessions that got Customer Engineering and Support up to speed.</dd>
+                <!-- TODO(Steph): add "What I'd do next as PM". -->
+              </dl>
+            </article>
+
+            <!-- TODO(Steph): optional third card, "A pattern across my portfolio":
+                 a recurring need across cash advance, earned wage access, PFM and
+                 lending customers, and the product idea it points to. No customer names.
+            <article class="card reveal">
+              <p class="label">Story 03</p>
+              <h3>A pattern across my portfolio</h3>
+              <dl class="steps">
+                <dt>Problem</dt><dd>...</dd>
+                <dt>What I noticed</dt><dd>...</dd>
+                <dt>What I'd build</dt><dd>...</dd>
+              </dl>
+            </article>
+            -->
           </div>
         </div>
-        <nav>
-          <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
-      </header>
+      </section>
 
-      <!-- Main -->
-      <div id="main">
-        <!-- Experience -->
-        <article id="experience">
-          <h2 class="major">Experience</h2>
+      <!-- Projects -->
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="wrap">
+          <div class="section__head">
+            <p class="label">002 / Things I build</p>
+            <p class="label">2025 &ndash; Present</p>
+          </div>
+          <h2 class="display" id="projects-title">Side <em>projects.</em></h2>
+          <p class="intro-line">Most of this is small and runs at home. The thread through all of it: systems that tell you when they're wrong.</p>
 
-          <h3>Plaid &mdash; Technical Account Manager</h3>
-          <p><i>June 2022 &ndash; Present</i></p>
-          <p>
-            Technical lead for a $20M+ portfolio of high-growth fintech
-            companies. I sit at the intersection of engineering, product, and
-            client strategy &mdash; my job is continuous customer discovery:
-            understanding what fintech engineering teams are trying to build,
-            what they need next, and how to get it to them.
-          </p>
-          <ul>
-            <li>
-              Voice of the customer within Plaid &mdash; synthesize field
-              insights across the portfolio into prioritized, actionable
-              feedback that shapes Product and Engineering roadmaps
-            </li>
-            <li>
-              Lead QBRs and technical roadmap discussions with engineering,
-              product, and executive stakeholders, aligning customer growth
-              plans with Plaid's product strategy
-            </li>
-            <li>
-              Run in-depth integration audits to find opportunities, size
-              their impact, and drive them to resolution &mdash; e.g., +$30K
-              MRR recovered from previously unbilled API traffic
-            </li>
-            <li>
-              Scope tailored solutions for high-throughput lending platforms
-              &mdash; tuning data quality, latency, and resiliency through
-              deep analysis of customer architectures
-            </li>
-          </ul>
-
-          <h3>Plaid &mdash; Technical Support Engineer</h3>
-          <p><i>May 2021 &ndash; June 2022</i></p>
-          <ul>
-            <li>
-              Subject matter expert for Plaid's Income Verification product
-              from beta through GA &mdash; funneled early-access customer
-              feedback to Product and Engineering and helped shape the launch
-            </li>
-            <li>
-              Partnered with high-touch clients to scope and prioritize
-              strategic integrations
-            </li>
-            <li>
-              Designed and delivered technical enablement content (training
-              videos, live sessions), accelerating ramp time for Customer
-              Engineering and Support teams
-            </li>
-          </ul>
-
-          <h3>Earlier</h3>
-          <p>
-            Full-stack software engineering at App Academy, and before that
-            four years scaling operations at an SF food-tech startup &mdash;
-            growing from team lead to technical operations manager. That's
-            where I first did product work: translating customer and
-            operational needs into features for the website and the internal
-            inventory, tracking, and dispatch systems.
-          </p>
-
-          <ul class="actions">
-            <li>
-              <a
-                href="./assets/Stephane Meyering Resume.pdf"
-                target="_blank"
-                class="button primary icon solid fa-download"
-                >Résumé (PDF)</a
-              >
-            </li>
-          </ul>
-        </article>
-
-        <!-- Projects -->
-        <article id="projects">
-          <h2 class="major">Co-habit</h2>
-          <span class="image main"
-            ><a href="https://github.com/steph-meyering/co-habit#technologies" target="_blank"
-              ><img src="images/cohabit2.png" alt="co-habit screenshot"
-            ></a>
-          </span>
-          <p>
-            A MERN stack web application that enables housemates to
-            automatically assign chores, split shared bills, and notify each
-            other of upcoming events
-          </p>
-          <ul>
-            <li>
-              <i>Backend &mdash; Node.js, MongoDB, Express, Passport.js</i>
-            </li>
-            <li>
-              <i>Frontend &mdash; React, Redux, Axios, Sass</i>
-            </li>
-          </ul>
-          <ul class="actions">
-            <li>
-              <a
-              href="https://github.com/steph-meyering/co-habit#technologies"
-              target="_blank"
-              class="button icon brands fa-github"
-              >Repo</a
-              >
-            </li>
-          </ul>
-
-          <h2 class="major">Fractals</h2>
-          <span class="image main"
-            ><a href="https://steph-meyering.github.io/fractals/" target="_blank"
-              ><img src="images/fractals2.jpg" alt="fractals screenshot"
-            ></a>
-          </span>
-          <p>
-          A Vanilla JavaScript Mandelbrot Set Visualizer.<br>
-          </p>
-          <ul class="actions">
-            <li>
-              <a
-                href="https://github.com/steph-meyering/fractals#highlights"
-                target="_blank"
-                class="button icon brands fa-github"
-                >Repo</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://steph-meyering.github.io/fractals/"
-                target="_blank"
-                class="button primary"
-                >Live</a
-              >
-            </li>
-          </ul>
-
-          <h2 class="major">Stereo</h2>
-          <span class="image main"
-            ><a href="https://github.com/steph-meyering/stereo#project-highlights" target="_blank"
-              ><img src="images/stereo-wave.png" alt="stereo screenshot" /></a
-          ></span>
-          <p>
-            A music streaming and sharing app, inspired by Soundcloud.
-          </p>
-          <ul>
-            <li>
-              <i>Backend &mdash; Ruby on Rails, PostgreSQL, AWS S3, BCrypt</i>
-            </li>
-            <li>
-              <i>Frontend &mdash; React, Redux, AJAX, Sass, Wavesurfer.js</i>
-            </li>
-          </ul>
-          <ul class="actions">
-            <li>
-              <a
-                href="https://github.com/steph-meyering/stereo#project-highlights"
-                target="_blank"
-                class="button icon brands fa-github"
-                >Repo</a
-              >
-            </li>
-          </ul>
-          <p>
-            <i>Live demos for Co-habit and Stereo were retired along with
-            Heroku's free tier &mdash; the code lives on in the repos.</i>
-          </p>
-        </article>
-
-        <!-- Skills -->
-        <article id="skills">
-          <h2 class="major">Skills</h2>
-          <ul class="skills-list">
-            <li class="skill-icon">
-              <i class="skill-icon devicon-javascript-plain colored"></i>
-              <p>JavaScript</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-python-plain colored"></i>
-              <p>Python</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-react-original colored"></i>
-              <p>React</p>
-            </li>
-            <li class="skill-icon">
-              <img
-                class="skill-img"
-                src="/assets/logos/redux-logo.png"
-                alt=""
-              />
-              <p>Redux</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-nodejs-plain colored"></i>
-              <p>Node</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-express-original"></i>
-              <p>Express</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-ruby-plain colored"></i>
-              <p>Ruby</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-rails-plain colored"></i>
-              <p>Rails</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-postgresql-plain colored"></i>
-              <p>PostgreSQL</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-mongodb-plain colored"></i>
-              <p>MongoDB</p>
-            </li>
-            <li class="skill-icon">
-              <i
-                class="skill-icon devicon-amazonwebservices-original colored"
-              ></i>
-              <p>AWS</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-git-plain colored"></i>
-              <p>Git</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-html5-plain colored"></i>
-              <p>HTML</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-css3-plain colored"></i>
-              <p>CSS</p>
-            </li>
-            <li class="skill-icon">
-              <i class="skill-icon devicon-jira-plain colored"></i>
-              <p>Jira</p>
-            </li>
-          </ul>
-          <p>
-            Day to day I live in customer conversations and data: SQL queries
-            and dashboards in Mode and Tableau to size opportunities, log
-            analysis in Kibana to get to root causes, Jira to keep
-            cross-functional work moving, and AI-assisted tooling with Claude
-            and Codex. The engineering background means I can prototype an
-            idea, read the code behind a bug, and hold my own in an
-            architecture review.
-          </p>
-        </article>
-
-        <!-- About -->
-        <article id="about">
-          <h2 class="major">About</h2>
-          <span class="image main"
-            ><img src="images/headshot.jpeg" alt=""
-          /></span>
-          <p>Hi, my name is Stéphane and I love to build things people need.</p>
-          <p>
-            My career has circled the product from every side: I ran
-            operations at a startup and turned what the team needed into
-            internal tools, trained as a full-stack engineer to build things
-            myself, and now work as a Technical Account Manager at Plaid
-            &mdash; embedded with engineering teams at some of the
-            fastest-growing fintech companies, hearing firsthand what they're
-            building and where the product should go next.
-            The throughline is product thinking: the best part of my job is
-            spotting the pattern across customer conversations, making the
-            case for what to build, and seeing it ship.
-          </p>
-          <p>
-            When I'm not working, I like to explore / hike in remote areas, and fly my drone to capture the views (I shot the background photo for this website in <a href="https://en.wikipedia.org/wiki/Dolomites">the Dolomites</a>).
-          </p>
-          <i class="space-after-pin fas fa-map-marker-alt"></i>San Francisco Bay Area
-          <br>
-          <i class="fas fa-graduation-cap"></i> App Academy &middot; Université de Montréal
-          <br>
-          <i class="space-after-pdf fas fa-file-pdf"></i> <a href="./assets/Stephane Meyering Resume.pdf" target="_blank">Résumé</a>
-        </article>
-
-        <!-- Contact -->
-        <article id="contact">
-          <h2 class="major">Contact</h2>
-          <form id="contact-form" method="post" action="">
-            <input type="text" name="website" id="input-website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute; left:-9999px; height:0; overflow:hidden;" />
-            <div class="fields">
-              <div class="field half">
-                <label for="input-name">Name</label>
-                <input type="text" name="name" id="input-name" />
-              </div>
-              <div class="field half">
-                <label for="input-email">Email</label>
-                <input type="email" name="email" id="input-email" />
-              </div>
-              <div class="field">
-                <label for="input-message">Message</label>
-                <textarea name="message" id="input-message" rows="4"></textarea>
-              </div>
+          <article class="row entry reveal">
+            <div class="row__side">
+              <p class="label">01 / Lead project</p>
+              <h3 class="entry__title">Plex concierge</h3>
+              <p class="entry__meta mono">WhatsApp &middot; Gemma 4 E4B<br />TypeScript &middot; Evals</p>
             </div>
-            <ul class="actions">
-              <li>
-                <input id="contact-submit" type="submit" value="Send Message" class="primary" />
-              </li>
-              <li><input type="reset" value="Reset" /></li>
-              <li id="contact-form-errors"></li>
+            <div class="row__main prose">
+              <p>
+                A WhatsApp concierge for a home media library I share with
+                five friends. They ask what's available, get help when
+                something won't play, find subtitles, and get "new for you"
+                alerts. It runs on a small local model (Gemma 4 E4B on a Mac
+                mini M4) in its own isolated container, kept apart from my
+                personal assistant so friends' messages never reach my own
+                data. Volume is tiny, so correctness matters far more than
+                speed.
+              </p>
+              <div class="stats">
+                <div><strong>1 of 9</strong><span>Asks delivered before the rebuild</span></div>
+                <div><strong>57/57</strong><span>Eval gate passed, about 10 s p90</span></div>
+                <div><strong>18&rarr;9</strong><span>Tools merged</span></div>
+              </div>
+              <ul class="ticks">
+                <li><b>The audit that changed the plan.</b> After several rounds of tweaks it never seemed to work, and the obvious question was whether to swap the model or give it more tools. I traced every real conversation from two weeks end to end. Of 9 asks, it fully delivered 1 on its own. Between them they had about 14 separate failures: about 8 in the system around the model (a notifier that reported "ok" while sending nothing, an expired sync token, a nearly full disk) and about 6 in the model itself.</li>
+                <li><b>Take decisions away from the model.</b> More tools make a small model less reliable, so I went the other way. Confirmations moved into code so the model can't approve its own action, a guard blocks any reply that claims something no tool did, and 18 tools were merged into 9.</li>
+                <li><b>An eval that tells the truth.</b> The old weekly suite scored 46 to 48 out of 48 while friends hit failures, because it didn't run the way production does. On identical code it passed cleanly only 5 times in 12. The new gate runs every case 3 times, safety cases must pass 3 of 3, and there's zero tolerance for a reply that claims an action that never happened.</li>
+                <li><b>Picking the model with data.</b> A six-way matrix of model size and thinking mode under production settings. Gemma 4 E4B with thinking on passed 57 of 57 at about 10 seconds p90. The larger models failed the gate, crashed, or needed a second model loaded on a 32 GB machine.</li>
+                <li><b>Outside review.</b> Before the rebuild, the plan went to a second AI model and a systems architect friend. I adopted most of their changes and pushed back on two. For example, a reviewer suggested a tool to reconnect the link between my two machines. It already reconnected on its own, so I made it notice a dead link faster instead, about 30 seconds instead of 90.</li>
+                <li><b>What's next.</b> Handing hard conversations to a larger hosted model, capped and isolated. Designed, not live yet.</li>
+              </ul>
+              <!-- TODO(Steph): add a Repo link here once the Plex concierge code and its test suite are public. -->
+            </div>
+          </article>
+
+          <article class="row entry reveal">
+            <div class="row__side">
+              <p class="label">02 / Personal agent</p>
+              <h3 class="entry__title">Fen</h3>
+              <p class="entry__meta mono">OpenClaw &middot; Telegram<br />Claude &middot; local Gemma</p>
+            </div>
+            <div class="row__main prose">
+              <p>
+                A privacy-first personal assistant I built on OpenClaw, before
+                hosted personal assistants existed. It runs on a Mac mini at
+                home, talks to me in Telegram topics, and handles a daily
+                brief, calendar, mail, reminders and messages. Each job goes
+                to the model that fits it, from Claude for replies to a local
+                Gemma model for background checks. The product question
+                behind it: what I'd trust to a self-hosted agent versus a
+                hosted one. My answer so far: for my most personal data,
+                set-and-forget digests instead of chat.
+              </p>
+              <div class="stats">
+                <div><strong>105k&rarr;1.4k</strong><span>Tokens after the context fix</span></div>
+                <div><strong>1</strong><span>Alert per incident, plus a recovery notice</span></div>
+              </div>
+              <ul class="ticks">
+                <li><b>105k tokens of sediment.</b> A context alert kept firing. The real baseline was 17.4k tokens. The rest was 82 days of automated heartbeat output, and a 12-hour heartbeat against a 5-hour cache lifetime rewrote the whole prompt every time. I compacted the session from 105,270 tokens to 1,358 and added a weekly compaction job that uses no model. The noisy alert stayed, since it's what found the problem.</li>
+                <li><b>One alerting framework.</b> Each of my data jobs had its own ad hoc monitoring. Now every job writes a heartbeat and a run log, one registry sets how stale each is allowed to get, and one shared script sends a single alert per incident plus a recovery notice. The new deep check caught a real data gap on day one that the old check had missed.</li>
+                <li><b>Local versus hosted, measured.</b> Moving the infrastructure check to local Gemma made it take 80 seconds instead of 6.5 on Claude Haiku. I kept it local anyway, because a check whose job is to tell you something broke shouldn't depend on a network round trip. Voice went to whisper.cpp after Gemma silently dropped the audio and invented a transcript.</li>
+                <li><b>Ask before acting.</b> A Send, Edit or Cancel card before any outbound email or message, and a cap of one unprompted message a day.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="row entry reveal">
+            <div class="row__side">
+              <p class="label">03 / Reliability</p>
+              <h3 class="entry__title">Home lab</h3>
+              <p class="entry__meta mono">Linux &middot; Docker<br />Python &middot; ffmpeg</p>
+            </div>
+            <div class="row__main prose">
+              <p>
+                Two machines at home (the Mac mini and a small Linux server
+                running 27 containers) serve the media library, home
+                automation, DNS and backups. Most of the work is making sure I
+                find out when something quietly breaks.
+              </p>
+              <div class="stats">
+                <div><strong>472 GB</strong><span>Freed (measured, not predicted)</span></div>
+              </div>
+              <ul class="ticks">
+                <li><b>A status dashboard that doesn't lie.</b> One page for every service and data job, built on the Python standard library with no build step. The hard lesson was a dead source that sat amber for days while showing plausible 13-day-old numbers. Stale data now turns into a failure after 6 hours, and missing data shows as missing, not green.</li>
+                <li><b>Quality-gated re-encoding.</b> To free disk space, video is re-encoded on the server's GPU, and the new file is kept only if a sampled SSIM score stays at 0.980 or above and it shrinks to 60% of the original or less. Grainier videos that failed got a second, higher-quality pass. It freed 472 GB, not the 718 GB the disk tool predicted (hardlinks), so the process now reports the measured change instead.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="row entry reveal">
+            <div class="row__side">
+              <p class="label">04 / From the archive</p>
+              <h3 class="entry__title">Fractals</h3>
+              <p class="entry__meta mono">Vanilla JavaScript<br />Canvas</p>
+            </div>
+            <div class="row__main prose">
+              <a class="shot" href="https://steph-meyering.github.io/fractals/" target="_blank" rel="noopener">
+                <img src="images/fractals2.jpg" alt="Fractals, a Mandelbrot set visualizer" loading="lazy" />
+              </a>
+              <p>A small fun one from my engineering days: a Mandelbrot set visualizer.</p>
+              <p class="mono links">
+                <a class="link" href="https://steph-meyering.github.io/fractals/" target="_blank" rel="noopener">Live</a>
+                <a class="link" href="https://github.com/steph-meyering/fractals#highlights" target="_blank" rel="noopener">Repo</a>
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Intro -->
+      <section class="section section--tint" id="intro" aria-label="About">
+        <div class="wrap row">
+          <div class="row__side">
+            <p class="label">003 / About</p>
+            <figure class="portrait">
+              <img src="images/headshot.jpeg" alt="Portrait of Steph Meyering" />
+              <figcaption class="mono">
+                <strong>Steph Meyering</strong>
+                <span>San Francisco Bay Area</span>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="row__main reveal">
+            <p class="lead">
+              Hi, I'm Steph (Stéphane on paper). I like building things
+              people need, and finding out fast whether they do.
+            </p>
+            <div class="prose">
+              <p>
+                I've come at product from three sides: running ops at a
+                startup, writing code after App Academy, and supporting and
+                managing fintech customers at Plaid.
+              </p>
+              <p>
+                Years on the customer side taught me that most product
+                problems show up as a pattern long before they show up on a
+                roadmap: the same request from several customers, the same
+                integration issue coming back. I'm good at spotting that
+                pattern and making the case for a fix. What I want next is to
+                own a problem end to end: decide what gets built, ship it, and
+                measure whether it worked.
+              </p>
+              <p>
+                In my own time I build AI tools on small local models, with
+                evals to keep them honest. Offline, I hike in remote places
+                and fly my drone to capture the views, like the one at the top
+                of this page.
+              </p>
+            </div>
+            <ul class="facts mono">
+              <li><span>Education</span>App Academy &middot; Université de Montréal, B.S. Communications and Politics</li>
+              <li><span>Résumé</span><a href="./assets/Stephane Meyering Resume.pdf" target="_blank" rel="noopener">Download PDF</a></li>
             </ul>
-          </form>
-        </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Work -->
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="wrap">
+          <div class="section__head">
+            <p class="label">004 / Experience</p>
+            <p class="label">2016 &ndash; Present</p>
+          </div>
+          <h2 class="display" id="work-title">The work<span class="accent">.</span></h2>
+
+          <article class="row entry reveal">
+            <div class="row__side">
+              <p class="label">01 / Present</p>
+              <h3 class="entry__title">Plaid</h3>
+              <p class="entry__meta mono">Technical Account Manager<br />Jun 2022 &ndash; Present</p>
+            </div>
+            <div class="row__main prose">
+              <p>
+                I'm the technical lead for a portfolio of fast-growing
+                fintechs. Most of the job is learning what their engineering
+                teams are trying to build and what's in the way, then getting
+                it fixed, on their side or Plaid's.
+              </p>
+              <div class="stats">
+                <div><strong>$20M<sup>+</sup></strong><span>Portfolio I'm technical lead for</span></div>
+                <div><strong>+$30K</strong><span>MRR recovered from unbilled API traffic</span></div>
+              </div>
+              <ul class="ticks">
+                <li>I turn what I hear across the portfolio into ranked feedback for Product and Engineering.</li>
+                <!-- TODO(Steph): add one example, like "One example: [request] from [N] customers became [change]." -->
+                <li>I lead quarterly business reviews and technical roadmap conversations with customers' engineering, product and executive teams, lining up their growth plans with where Plaid's product is going.</li>
+                <li>I run integration audits across my portfolio to find gaps and size them. One found the $30K a month in unbilled traffic in the first product story.</li>
+                <li>I work with lending platforms' engineers on their Plaid setup to improve data quality, latency and reliability.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="row entry reveal">
+            <div class="row__side">
+              <p class="label">02 / Before</p>
+              <h3 class="entry__title">Plaid</h3>
+              <p class="entry__meta mono">Technical Support Engineer<br />May 2021 &ndash; Jun 2022</p>
+            </div>
+            <div class="row__main prose">
+              <ul class="ticks">
+                <li>I was the subject matter expert for Income Verification from beta through GA, passing early-access customer feedback to Product and Engineering and helping shape the launch.</li>
+                <li>I partnered with high-touch clients to scope and prioritize strategic integrations.</li>
+                <li>I designed and delivered training videos and live sessions that sped up ramp time for Customer Engineering and Support.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="row entry reveal">
+            <div class="row__side">
+              <p class="label">03 / Earlier</p>
+              <h3 class="entry__title">Startup ops &amp; engineering</h3>
+              <p class="entry__meta mono">App Academy: Fall 2019 &ndash; Spring 2020<br />SF food-tech startup: Aug 2016 &ndash; Mar 2019</p>
+            </div>
+            <div class="row__main prose">
+              <p>
+                Before Plaid I trained as a full-stack software engineer at
+                App Academy. Before that I spent close to three years scaling
+                operations at an SF food-tech startup, growing from team lead
+                to technical operations manager. That's where I first did
+                product work: translating customer and operational needs into
+                features for the website and the internal inventory, tracking
+                and dispatch systems.
+              </p>
+              <p class="mono"><a class="link" href="./assets/Stephane Meyering Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section section--tint" id="skills" aria-labelledby="skills-title">
+        <div class="wrap">
+          <div class="section__head">
+            <p class="label">005 / Skills</p>
+            <p class="label">Product first</p>
+          </div>
+          <h2 class="display" id="skills-title">Toolkit<span class="accent">.</span></h2>
+
+          <div class="row skill reveal">
+            <h3 class="row__side">Product &amp; data</h3>
+            <div class="row__main">
+              <ul class="tags">
+                <li>API integrations</li><li>Customer discovery</li><li>SQL</li><li>Mode</li><li>Tableau</li><li>Kibana</li><li>Jira</li>
+              </ul>
+              <p class="prose">
+                Day to day I live in customer conversations and data: SQL
+                queries and dashboards in Mode and Tableau to size
+                opportunities, log analysis in Kibana to get to root causes,
+                and Jira to keep cross-functional work moving.
+              </p>
+            </div>
+          </div>
+
+          <div class="row skill reveal">
+            <h3 class="row__side">AI</h3>
+            <div class="row__main">
+              <ul class="tags">
+                <li>Eval design &amp; regression gates</li><li>Local LLM ops (Ollama, Gemma)</li><li>Model selection by measurement</li><li>Tool design for small models</li><li>whisper.cpp</li><li>Claude Code</li><li>Codex</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="row skill reveal">
+            <h3 class="row__side">Engineering</h3>
+            <div class="row__main">
+              <ul class="tags">
+                <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>Node</li><li>React</li><li>Docker</li><li>Linux</li><li>SQLite</li><li>PostgreSQL</li><li>Git</li>
+              </ul>
+              <p class="prose">
+                The engineering background means I can prototype an idea,
+                read the code behind a bug, and hold my own in an
+                architecture review.
+              </p>
+            </div>
+          </div>
+
+          <div class="row skill reveal">
+            <h3 class="row__side">Also</h3>
+            <div class="row__main">
+              <p class="prose">
+                SSH and server administration, macOS
+                automation, networking (DNS, Tailscale), MQTT, plus earlier
+                work in Ruby, Rails, Express, Redux, MongoDB and AWS.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap">
+          <p class="label">006 / Contact</p>
+          <h2 class="display" id="contact-title">Let's talk<span class="accent-ink">.</span></h2>
+          <div class="row contact__row">
+            <p class="row__side contact__blurb">
+              Always up for talking fintech, product, or making small models
+              behave. Send a note and I'll get back to you.
+            </p>
+            <form class="row__main form" id="contact-form" method="post" action="" novalidate>
+              <input type="text" name="website" id="input-website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" />
+              <div class="form__grid">
+                <label>
+                  <span class="mono">Name</span>
+                  <input type="text" name="name" id="input-name" autocomplete="name" />
+                </label>
+                <label>
+                  <span class="mono">Email</span>
+                  <input type="email" name="email" id="input-email" autocomplete="email" />
+                </label>
+                <label class="form__full">
+                  <span class="mono">Message</span>
+                  <textarea name="message" id="input-message" rows="4"></textarea>
+                </label>
+              </div>
+              <div class="form__actions">
+                <input id="contact-submit" type="submit" value="Send message" />
+                <span id="contact-form-errors" class="mono" role="status" aria-live="polite"></span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__inner">
+        <a class="footer__mark" href="#top" aria-label="Back to top">SM<span class="accent">.</span></a>
+        <nav class="footer__links mono" aria-label="Social links">
+          <a href="https://www.linkedin.com/in/steph-meyering/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/steph-meyering" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="mailto:stephane.meyering@gmail.com">Email</a>
+          <a href="./assets/Stephane Meyering Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+        </nav>
+        <p class="footer__copy mono">&copy; 2026 Steph Meyering &middot; <a href="https://github.com/steph-meyering/portfolio" target="_blank" rel="noopener">Source</a></p>
       </div>
+    </footer>
 
-      <!-- Footer -->
-      <footer id="footer">
-        <ul class="icons">
-          <li>
-            <a
-              href="https://www.linkedin.com/in/steph-meyering/"
-              target="_blank"
-              class="icon brands fa-linkedin"
-              rel="noopener noreferrer"
-              ><span class="label">LinkedIn</span></a
-            >
-          </li>
-          <li>
-            <a
-              href="mailto:stephane.meyering@gmail.com"
-              target="_blank"
-              class="icon fa-envelope"
-              rel="noopener noreferrer"
-              ><span class="label">Email</span></a
-            >
-          </li>
-          <li>
-            <a
-              href="https://github.com/steph-meyering"
-              target="_blank"
-              class="icon brands fa-github"
-              rel="noopener noreferrer"
-              ><span class="label">Github</span></a
-            >
-          </li>
-        </ul>
-        <p class="copyright">&copy; 2026 Stephane Meyering | <a href="https://github.com/steph-meyering/portfolio" target="_blank">GitHub Repo</a> </p>
-      </footer>
-    </div>
-
-    <!-- BG -->
-    <div id="bg"></div>
-
-    <!-- Scripts -->
-    <script src="assets/js/jquery.min.js"></script>
-    <script src="assets/js/browser.min.js"></script>
-    <script src="assets/js/breakpoints.min.js"></script>
-    <script src="assets/js/util.js"></script>
-    <script src="assets/js/main.js"></script>
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@2.4.1/dist/email.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2.4.1/dist/email.min.js"></script>
+    <script src="assets/js/site.js"></script>
   </body>
 </html>
