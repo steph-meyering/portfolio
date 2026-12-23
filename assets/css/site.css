@@ -150,6 +150,7 @@ h1, h2, h3, p, ul, ol, dl, figure { margin: 0; }
 .hero__headline em { font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--accent); letter-spacing: -0.01em; }
 .hero__sub { margin-top: 16px; max-width: 34em; color: #d4d8e0; font-size: 18px; line-height: 1.55; }
 .hero__role { margin-top: 18px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--on-ink-muted); }
+.hero__proof { margin-top: 10px; max-width: 34em; color: #d4d8e0; font-size: 15px; line-height: 1.5; }
 .hero__credit { align-self: flex-end; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(154, 163, 181, 0.7); }
 
 /* ---------- Sections ---------- */
